@@ -1,0 +1,1 @@
+Un bar de mala muerte dentro de los barrios bajos de Borealis. Aunque es territorio neutral, es un sitio frecuentado por las Rosas Pródigas.
