@@ -1,0 +1,5 @@
+Gabriel Ravings es un perro viejo de los barrios bajos de Borealis y el actual líder de las [[Las Rosas Pródigas|Rosas Pródigas]], lleva más 10 años a la cabeza de la pandilla.
+
+Gabriel es un hombre calmado, capaz de mantener la sangre fría la mayor parte del tiempo. A su edad, pocas cosas le quedan ya por ver. Es un tanto cínico, pero se preocupa genuinamente por su gente.
+
+Generalmente, no es especialmente agresivo ni violento, pero eso no significa que no sienta bastante desagrado por el gobierno de la ciudad, especialmente en todo lo que respecta a La Academia. Cree en la revolución popular y en armar al pueblo. Según él, cree que solo se puede conseguir un cambio mediante el choque entre las fuerzas del gobierno y un ejército proletario armado. Aunque, con la edad, se ha ido apartando del frente y ahora más un puesto como líder entre bastidores de las Rosas. Ahora mismo, solo le importa proteger a los suyos y velar por su bienestar. Los asuntos más... Conflictivos se los ha legado a su hija adoptiva, [[Agni Ravings|Agni]].![[Gabriel.png]]
