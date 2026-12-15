@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Terreno/Reinos/Borealis/Ciudad de Borealis/La Academia.md",
+                "file": "Arquitectura Servidor/Mods Necesarios.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "La Academia"
+              "title": "Mods Necesarios"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Terreno/Reinos/Borealis/Ciudad de Borealis/La Academia.md",
+                "file": "Arquitectura Servidor/Mods Necesarios.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,8 +191,8 @@
   },
   "active": "9a9a5c5df5829676",
   "lastOpenFiles": [
-    "README.md",
     "Terreno/Reinos/Borealis/Ciudad de Borealis/La Academia.md",
+    "README.md",
     "Terreno/Reinos/Borealis/Ciudad de Borealis/El Cubilete.md",
     "Arquitectura Servidor/Mods Necesarios.md",
     "Terreno/Reinos/Borealis/Ciudad de Borealis",
