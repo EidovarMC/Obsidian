@@ -11,14 +11,12 @@
             "id": "9a9a5c5df5829676",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Arquitectura Servidor/Mods Necesarios.md",
-                "mode": "source",
-                "source": false
+                "file": "SRC/roscaeliferccd.png"
               },
-              "icon": "lucide-file",
-              "title": "Mods Necesarios"
+              "icon": "lucide-image",
+              "title": "roscaeliferccd"
             }
           }
         ]
@@ -161,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Arquitectura Servidor/Mods Necesarios.md",
+                "file": "SRC/roscaeliferccd.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,6 +189,9 @@
   },
   "active": "9a9a5c5df5829676",
   "lastOpenFiles": [
+    "SRC/Gabriel.png",
+    "SRC/roscaeliferccd.png",
+    "Arquitectura Servidor/Mods Necesarios.md",
     "Arquitectura Servidor/Versión y Loader.md",
     "Sin título.md",
     "Sin título 2.md",
@@ -215,10 +216,7 @@
     "Terreno/Naciones/Borealis",
     "Terreno/Naciones",
     "Terreno",
-    "SRC/roscaeliferccd.png",
-    "SRC/Gabriel.png",
     "SRC",
-    "Arquitectura Servidor/Mods Necesarios.md",
     "README.md",
     "Terreno/Estructuras",
     "Secundarias",
