@@ -1,22 +1,20 @@
 {
   "main": {
-    "id": "b1df08847eaa5f64",
+    "id": "b8970ca2f83517b8",
     "type": "split",
     "children": [
       {
-        "id": "6005afcff2c35927",
+        "id": "caf7f59529acbe71",
         "type": "tabs",
         "children": [
           {
-            "id": "9a9a5c5df5829676",
+            "id": "f93de51420b0d258",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "SRC/roscaeliferccd.png"
-              },
-              "icon": "lucide-image",
-              "title": "roscaeliferccd"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
             }
           }
         ]
@@ -25,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "5b1482f237898a62",
+    "id": "646a8efb3b19fe5a",
     "type": "split",
     "children": [
       {
-        "id": "ed7788a2121dc640",
+        "id": "b6a9bd4429682132",
         "type": "tabs",
         "children": [
           {
-            "id": "b8ade5e109c01ab3",
+            "id": "9eb8ea94c104e1b6",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -48,7 +46,7 @@
             }
           },
           {
-            "id": "8a6ea7bb8b7045a7",
+            "id": "2fa471a074eca7d0",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -65,7 +63,7 @@
             }
           },
           {
-            "id": "f251f8dc2a50dcfe",
+            "id": "8ffc5c430486ff34",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -84,20 +82,19 @@
     "width": 300
   },
   "right": {
-    "id": "b45deb6132aa2d9c",
+    "id": "9695e98494254af4",
     "type": "split",
     "children": [
       {
-        "id": "8f50ce773980ed05",
+        "id": "17e9cdb35a655ef3",
         "type": "tabs",
         "children": [
           {
-            "id": "36b2c31c5f2882ce",
+            "id": "7d344f54a9e92d36",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Arquitectura Servidor/Mods Necesarios.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -111,12 +108,11 @@
             }
           },
           {
-            "id": "657e6be35b041174",
+            "id": "14edd1feed381ad5",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Arquitectura Servidor/Mods Necesarios.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -125,7 +121,7 @@
             }
           },
           {
-            "id": "63fb0262b4bc5beb",
+            "id": "7f56cc1164137bb7",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -140,7 +136,7 @@
             }
           },
           {
-            "id": "ae894ecffc73be44",
+            "id": "19394e546803a8cf",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -154,12 +150,12 @@
             }
           },
           {
-            "id": "7a8efdba5a178809",
+            "id": "870c18c22e5dbd16",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "SRC/roscaeliferccd.png",
+                "file": "Sin título.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -168,12 +164,12 @@
               "title": "Esquema"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 375.5
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -187,39 +183,26 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "9a9a5c5df5829676",
+  "active": "9eb8ea94c104e1b6",
   "lastOpenFiles": [
-    "SRC/Gabriel.png",
-    "SRC/roscaeliferccd.png",
-    "Arquitectura Servidor/Mods Necesarios.md",
-    "Arquitectura Servidor/Versión y Loader.md",
-    "Sin título.md",
-    "Sin título 2.md",
-    "Sin título 1.md",
-    "Sin título 3.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/Las Rosas Pródigas.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/La Academia.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Soul.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Jacob.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Iris Lysandre.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Indra.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Gabriel Ravings.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Amélie.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Akira.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Agni Ravings.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Ada Vechorenko.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Soul.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Jacob.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Iris Lysandre.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Indra.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/Las Rosas Pródigas.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/La Academia.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis",
     "Terreno/Naciones/Borealis",
     "Terreno/Naciones",
-    "Terreno",
-    "SRC",
-    "README.md",
-    "Terreno/Estructuras",
-    "Secundarias",
-    "Historia Principal"
+    "Sin título.md"
   ]
 }
