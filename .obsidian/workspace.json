@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sin título 3.md",
+                "file": "Terreno/Reinos/Borealis/Ciudad de Borealis/Facciones/La Academia.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sin título 3"
+              "title": "La Academia"
             }
           }
         ],
@@ -205,12 +205,13 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "072f95574a33a908",
+  "active": "b8ade5e109c01ab3",
   "lastOpenFiles": [
+    "Nuevo documento de texto.txt",
+    "Sin título 3.md",
     "Terreno/Reinos/Borealis/Ciudad de Borealis/Facciones/La Academia.md",
     "Sin título 2.md",
     "Sin título 1.md",
-    "Sin título 3.md",
     "Terreno/Reinos/Borealis/Ciudad de Borealis/El Cubilete.md",
     "Sin título.md",
     "Arquitectura Servidor/Mods Necesarios.md",
