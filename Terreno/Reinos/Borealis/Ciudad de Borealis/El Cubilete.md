@@ -1,0 +1,3 @@
+Un bar de mala muerte situado en los barrios bajos de la Ciudad de Borealis. Pese a que es técnicamente territorio neutral, es muy frecuentado por las [[Las Rosas Pródigas|Rosas Pródigas]]. Muy popular entre tahúres. Es bastante común encontrarse a [[Gabriel Ravings]] en la barra.
+
+Tiene el aspecto de tu típico bar clandestino underground que podrías encontrarte en lugares como la zona metropolitana de Barcelona. Muy punkarra, aunque tiene esa vibra un poco a pollavieja.
