@@ -11,12 +11,14 @@
             "id": "9a9a5c5df5829676",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "SRC/roscaeliferccd.png"
+                "file": "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "roscaeliferccd"
+              "icon": "lucide-file",
+              "title": "El Cubilete"
             }
           }
         ]
@@ -159,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SRC/roscaeliferccd.png",
+                "file": "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,11 +191,12 @@
   },
   "active": "9a9a5c5df5829676",
   "lastOpenFiles": [
-    "SRC/Gabriel.png",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
+    "Sin título.md",
     "SRC/roscaeliferccd.png",
+    "SRC/Gabriel.png",
     "Arquitectura Servidor/Mods Necesarios.md",
     "Arquitectura Servidor/Versión y Loader.md",
-    "Sin título.md",
     "Sin título 2.md",
     "Sin título 1.md",
     "Sin título 3.md",
@@ -205,7 +208,6 @@
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Agni Ravings.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Ada Vechorenko.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Soul.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Jacob.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Iris Lysandre.md",
