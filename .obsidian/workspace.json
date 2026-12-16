@@ -169,9 +169,19 @@
               "icon": "lucide-list",
               "title": "Esquema"
             }
+          },
+          {
+            "id": "f6a95932db5af8bc",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -186,13 +196,14 @@
       "templates:Insertar plantilla": false,
       "command-palette:Abrir paleta de comandos": false,
       "bases:Crear nueva base": false,
-      "github-sync:Sync with Remote": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a9a5c5df5829676",
+  "active": "b8ade5e109c01ab3",
   "lastOpenFiles": [
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
     "Sin título.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
     "SRC/roscaeliferccd.png",
     "SRC/Gabriel.png",
     "Arquitectura Servidor/Mods Necesarios.md",
@@ -207,7 +218,6 @@
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Akira.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Agni Ravings.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Ada Vechorenko.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Soul.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Jacob.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Iris Lysandre.md",
