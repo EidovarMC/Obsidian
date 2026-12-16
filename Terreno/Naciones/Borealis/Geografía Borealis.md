@@ -1,0 +1,1 @@
+Borealis es una vasta nación de clima frío pero no extremo, con grandes bosques frondosos y prados verdes en casi toda su extensión a excepción de la **Ciudad de Borealis**
