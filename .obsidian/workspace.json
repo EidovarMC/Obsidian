@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "6005afcff2c35927",
+        "id": "4321cddabfa76ba7",
         "type": "tabs",
         "children": [
           {
-            "id": "9a9a5c5df5829676",
+            "id": "9e1c5bfe17a7c6f5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
-                "mode": "source",
-                "source": false
+                "aFile": ".obsidian/workspace.json",
+                "bFile": ".obsidian/workspace.json",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "El Cubilete"
+              "icon": "diff",
+              "title": "Diff: workspace.json  (Working Tree)"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 261.5
   },
   "right": {
     "id": "b45deb6132aa2d9c",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
+                "file": "SRC/eidovarmap.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 375.5
+    "width": 349.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,20 +199,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b8ade5e109c01ab3",
+  "active": "f6a95932db5af8bc",
   "lastOpenFiles": [
-    "Sin título.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Sol Antártida.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/La Academia.md",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/Las Rosas Pródigas.md",
+    "Arquitectura Servidor/Versión y Loader.md",
+    "Arquitectura Servidor/Mods Necesarios.md",
     "SRC/roscaeliferccd.png",
     "SRC/Gabriel.png",
-    "Arquitectura Servidor/Mods Necesarios.md",
-    "Arquitectura Servidor/Versión y Loader.md",
+    "SRC/eidovarmap.png",
+    "SRC/agni ravings.jpg",
+    "Terreno/Naciones/Borealis/Ciudad de Borealis/El Cubilete.md",
+    "Terreno/Naciones/Borealis/Geografía Borealis.md",
+    "Sin título.md",
     "Sin título 2.md",
     "Sin título 1.md",
     "Sin título 3.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/Las Rosas Pródigas.md",
-    "Terreno/Naciones/Borealis/Ciudad de Borealis/Facciones/La Academia.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Gabriel Ravings.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Amélie.md",
     "Terreno/Naciones/Borealis/Ciudad de Borealis/NPCs/Akira.md",
