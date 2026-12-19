@@ -7,6 +7,12 @@ Por lo general, Agni es bastante relajada, pero no se anda con tonterías. Si no
 Cada vez que las Rosas andan por ahí haciendo de las suyas, es muy probable que sea Agni la que está al frente.
 
 Pese a lo que pueda parecer, Agni no es tonta ni nada parecido, es astuta y sabe jugar sus cartas, aunque sus emociones y su impulsividad a veces la traicionan.
+## Historia
+Agni no sabe quienes fueron sus padres biológicos, solo sabe lo obvio, que eran de Kedran, pues ella misma es de origen Kedraní. Agni es una niña no registrada, así que nunca hubo ningún papel ni nadie que pudiera reclamada. Creció en el Orfanato Siamés, pero huyó a causa de los malos tratos que sufría y empezó a sobrevivir en las calles a muy corta edad. Al menos, eso fue hasta que intentó atracar a la persona equivocada: Gabriel Ravings, que para aquel entonces todavía no lideraba las Rosas Pródigas, pero ya era un reconocido veterano dentro de la pandilla.
+
+Este, sintiendo cierta compasión hacia la pobre niña frente a él, decidió cumplir uno de sus pocos deseos y la adoptó, cuidó de ella como si fuera su propia hija.
+
+Fue Gabriel el que ayudó a Agni a adaptarse los primeros meses después de despertar su Reminiscencia. Fue Gabriel quien le enseñó a luchar y, también fue Gabriel quien le construyó a Agni su característico bajo-hacha, que incluso hoy en día utiliza como herramienta para canalizar sus habilidades pirománticas.
 ## Thorns
 La banda de Agni, de la cuál también forman parte Nitolasio Caramoco como batería y Nox como el guitarrista. Agni, por su lado, es la bajista y la vocalista de la banda. Son muy populares en la escena underground, aunque algunos critican su existencia por el hecho de estar vinculada a una pandilla.
 ## Reminiscencia: Melodía Ardiente
